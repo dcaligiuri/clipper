@@ -76,7 +76,6 @@ async def form_post(user_input: str = Form(...)):
        html_lines = ""
        for line in parsed_response:
            line = line.strip()
-           print(line)
            # Try to extract timestamp at the start of the line (e.g., '0:01 funny moment')
            ts_match = re.match(r"^(\d{1,2}:\d{2}(?::\d{2})?)\s+(.*)", line)
            if ts_match:
